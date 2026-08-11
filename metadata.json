@@ -1,0 +1,6 @@
+{
+  "name": "Server Pulsa",
+  "description": "Server Pulsa Otomatis dengan deposit bank/QRIS, integrasi API operator H2H, dan web admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
